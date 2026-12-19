@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Maharshi.
 
-<!--
-**Maharshi1706barot/Maharshi1706barot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Machine Learning · Intelligent Agents · Autonomous Systems**
 
-Here are some ideas to get you started:
+I'm a Computer Programming and Analysis graduate from George Brown College, exploring artificial intelligence and its applications in autonomous systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current focus
+- Reinforcement learning and robotics
+- Agentic AI and multi-agent systems
+- Deep learning and computer vision
+
+## Technical stack
+Python | NumPy | Pandas | Scikit-learn | TensorFlow | Jupyter | Gymnasium | MiniGrid
+
+## Currently learning
+- PyTorch
+- Hugging Face Agents
+- Deep reinforcement learning
+
+## Education & certification
+- Advanced Diploma — Computer Programming and Analysis
+- Machine Learning Specialization — DeepLearning.AI and Stanford Online
+
+## Research interests
+Intelligent agents, autonomous navigation, robotics and computer vision.
+
+---
+*Learning through experimentation, one project at a time.*
